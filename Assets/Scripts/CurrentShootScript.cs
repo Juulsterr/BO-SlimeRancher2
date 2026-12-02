@@ -12,6 +12,8 @@ public class CurrentShootScript : MonoBehaviour
     public float vacuumeSpeed = 3.0f;
     private List<GameObject> objectsToVacuum = new List<GameObject>();
 
+    [SerializeField] private GameObject suckPS;
+
 
     public void Update()
     {
@@ -46,6 +48,8 @@ public class CurrentShootScript : MonoBehaviour
                         vacuumeSpeed * Time.deltaTime);
                 }
             }
+
+            Instantiate(suckPS, firePoint.position, Quaternion.identity);
         }
 
         Shoot();
