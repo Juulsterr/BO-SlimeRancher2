@@ -14,8 +14,18 @@ public class DayNightTimer : MonoBehaviour
 
     void Update()
     {
-        startMinutes += Time.deltaTime;
-        clockText.text = Mathf.Floor(startMinutes).ToString();
+        startSeconds += Time.deltaTime;
+        clockText.text = Mathf.Floor(startMinutes).ToString() + ":" + Mathf.Floor(startSeconds).ToString("00");
+        MinuteCheck();
+    }
+
+private void MinuteCheck()
+    {
+        if (startSeconds >= 60f)
+        {
+            startMinutes += 1f;
+            startSeconds = 0f;
+        }
     }
 }
 
