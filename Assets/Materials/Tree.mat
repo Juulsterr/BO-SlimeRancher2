@@ -236,11 +236,11 @@ Material:
     m_Ints:
     - _ToonMaterialVersion: 0
     m_Floats:
-    - _1st2nd_Shades_Feather: 0.017
-    - _1st_ShadeColor_Feather: 0.023
-    - _1st_ShadeColor_Step: 0.765
-    - _2nd_ShadeColor_Feather: 0.017
-    - _2nd_ShadeColor_Step: 0.212
+    - _1st2nd_Shades_Feather: 0.16
+    - _1st_ShadeColor_Feather: 0.099
+    - _1st_ShadeColor_Step: 0.724
+    - _2nd_ShadeColor_Feather: 0.16
+    - _2nd_ShadeColor_Step: 0.453
     - _AORemapMax: 1
     - _AORemapMin: 0
     - _ARSampler_AlphaOn: 0
@@ -269,8 +269,8 @@ Material:
     - _AutoRenderQueue: 1
     - _BaseColorOverridden: 0
     - _BaseColorVisible: 1
-    - _BaseColor_Step: 0.765
-    - _BaseShade_Feather: 0.023
+    - _BaseColor_Step: 0.724
+    - _BaseShade_Feather: 0.099
     - _Base_Speed: 0
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
@@ -408,7 +408,7 @@ Material:
     - _SecondShadeOverridden: 0
     - _SecondShadeVisible: 1
     - _Set_SystemShadowsToBase: 1
-    - _ShadeColor_Step: 0.212
+    - _ShadeColor_Step: 0.453
     - _Smoothness: 0.5
     - _SmoothnessRemapMax: 1
     - _SmoothnessRemapMin: 0
@@ -454,15 +454,15 @@ Material:
     - _TransparentCullMode: 2
     - _TransparentEnabled: 0
     - _TransparentZWrite: 0
-    - _TweakHighColorOnShadow: 0
+    - _TweakHighColorOnShadow: 1
     - _TweakMatCapOnShadow: 0
-    - _Tweak_HighColorMaskLevel: 0
+    - _Tweak_HighColorMaskLevel: 1
     - _Tweak_LightDirection_MaskLevel: 0
     - _Tweak_MatCapUV: 0
     - _Tweak_MatcapMaskLevel: 0
     - _Tweak_RimLightMaskLevel: 0
     - _Tweak_ShadingGradeMapLevel: 0
-    - _Tweak_SystemShadowsLevel: 0
+    - _Tweak_SystemShadowsLevel: -0.095
     - _Tweak_transparency: 0
     - _UVDetail: 0
     - _Unlit_Intensity: 0
@@ -481,15 +481,15 @@ Material:
     - _simpleUI: 0
     - _utsTechnique: 1
     m_Colors:
-    - _1st_ShadeColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-    - _2nd_ShadeColor: {r: 0.30817598, g: 0.30817598, b: 0.30817598, a: 1}
+    - _1st_ShadeColor: {r: 0.61006284, g: 0.61006284, b: 0.61006284, a: 1}
+    - _2nd_ShadeColor: {r: 0.34591186, g: 0.34591186, b: 0.34591186, a: 1}
     - _AngelRingMaskColor: {r: 0, g: 1, b: 0, a: 1}
     - _AngelRing_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Ap_RimLightColor: {r: 1, g: 1, b: 1, a: 1}
-    - _BaseColor: {r: 1, g: 0.9206904, b: 0.7201257, a: 1}
+    - _BaseColor: {r: 1, g: 0.9434631, b: 0.79559743, a: 1}
     - _BaseColorMap_MipInfo: {r: 0, g: 0, b: 0, a: 0}
     - _BaseColorMaskColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 1, g: 0.9206904, b: 0.7201257, a: 1}
+    - _Color: {r: 1, g: 0.9434631, b: 0.79559743, a: 1}
     - _ColorShift: {r: 0, g: 0, b: 0, a: 1}
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
